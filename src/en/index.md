@@ -1,4 +1,5 @@
 ---
+description: "Documentation for owners of a self-hosted Hooba server: one-command installation on a VPS, maintenance, backups and community management."
 layout: home
 title: Documentation for Hooba server owners
 titleTemplate: false

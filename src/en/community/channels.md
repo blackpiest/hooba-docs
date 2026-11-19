@@ -1,3 +1,7 @@
+---
+description: "Text and voice channels in Hooba: creating, ordering, private channels, channel permissions and the pinned message."
+---
+
 # Channels
 
 Channels are either **text** (messages, images, reactions) or **voice** (voice for up to 8 people and screen sharing). Staff can create and change channels.

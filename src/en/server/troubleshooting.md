@@ -1,3 +1,7 @@
+---
+description: "Troubleshooting a Hooba server: the site doesn't open, no voice or screen sharing, port already in use, out of memory, the server won't start."
+---
+
 # Troubleshooting
 
 ## Where to start

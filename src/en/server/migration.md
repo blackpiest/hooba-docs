@@ -1,3 +1,7 @@
+---
+description: "How to move a Hooba server to another VPS without losing members, messages or images: backup, carrying over passwords, pointing the address and restoring."
+---
+
 # Moving to another server
 
 You can change hosting providers or plans without losing data: members, messages and images move along with the server's passwords.

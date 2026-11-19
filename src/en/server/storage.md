@@ -1,3 +1,7 @@
+---
+description: "Disk space for chat images on a Hooba server: how the quota works, how to change it and how to check free disk space."
+---
+
 # Image storage
 
 Members attach images to messages (PNG, JPEG, WebP, up to 4 at a time). They are stored on the server's disk.

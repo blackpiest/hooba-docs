@@ -1,3 +1,7 @@
+---
+description: "The hooba command for server maintenance: the menu and every command — status, start, stop, update, rollback, backups, logs and voice check."
+---
+
 # The hooba command
 
 The whole server is managed by one command — `hooba`. You can run it on the server from any folder.

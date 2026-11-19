@@ -1,4 +1,5 @@
 ---
+description: "First login to a new Hooba server: the /setup page, the setup token, creating the community owner and what to do right after."
 prev:
   text: Install
   link: /en/start/install

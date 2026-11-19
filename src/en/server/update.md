@@ -1,3 +1,7 @@
+---
+description: "How to update a Hooba server with hooba update, roll back to the previous version and what to do if the update fails to download."
+---
+
 # Update and rollback
 
 ## Update
@@ -13,7 +17,7 @@ What happens:
 3. The server is rebuilt (5–15 minutes) and restarted. The website and voice are unavailable for about a minute during this.
 4. The script checks that the new version responds.
 
-If there's no new version, the script simply rebuilds the current one — this is safe.
+If there's no new version, the script simply rebuilds the current one — this is safe. The rebuild also downloads the latest security fixes for the web server (nginx) and Node.js, so updating is worth it even when there's no new version of Hooba.
 
 ::: tip When to update
 Preferably at a quiet time — the rebuild loads the server, and members in voice are disconnected during the restart.

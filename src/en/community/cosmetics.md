@@ -1,3 +1,7 @@
+---
+description: "Hooba member mini-profiles: badges, titles, the showcase and challenges that reward cosmetics."
+---
+
 # Badges, titles, challenges
 
 Each member has a mini-profile: a character, background, frame, up to 3 badges and a title. Members put it together themselves in the profile editor, and the owner decides what's available there.

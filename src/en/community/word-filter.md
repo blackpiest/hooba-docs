@@ -1,3 +1,7 @@
+---
+description: "The banned word filter in Hooba: masking words with asterisks in messages and blocking such logins and display names."
+---
+
 # Word filter
 
 Words from the list are automatically replaced in messages with asterisks of the same length: `*****`. A word like that also can't be used to register (in a login) or saved as a display name.

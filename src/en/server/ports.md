@@ -1,3 +1,7 @@
+---
+description: "Which ports a Hooba server needs (web, voice, TURN), the hosting firewall and UFW, servers behind NAT and checking ports from outside."
+---
+
 # Ports and firewall
 
 ## Which ports are needed

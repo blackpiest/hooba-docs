@@ -1,3 +1,7 @@
+---
+description: "HTTPS for a Hooba server: domain or IP, automatic Let's Encrypt certificate renewal, expired certificates and changing the address."
+---
+
 # Address and certificate
 
 The Hooba site only works over `https://` — without it, browsers don't allow access to the microphone and screen sharing. Let's Encrypt issues the certificate for free, and the installer takes care of it.

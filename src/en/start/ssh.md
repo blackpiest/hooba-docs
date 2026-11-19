@@ -1,4 +1,5 @@
 ---
+description: "How to connect to your VPS over SSH from Windows, macOS or Linux to run the Hooba installation and maintenance commands."
 next:
   text: Install
   link: /en/start/install

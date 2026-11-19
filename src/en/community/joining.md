@@ -1,3 +1,7 @@
+---
+description: "How members join a Hooba server: registering with an invite, using it in the browser or the desktop app, and fixing voice problems."
+---
+
 # How to join
 
 You can send this page to new members.

@@ -1,3 +1,7 @@
+---
+description: "Moderation on a Hooba server: warning, kicking and banning members, voice channel actions, deleting messages and unbanning."
+---
+
 # Moderation
 
 The owner and admins can moderate. Actions on **admins** are available only to the owner. The owner can't be moderated.

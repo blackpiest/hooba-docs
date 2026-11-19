@@ -1,3 +1,7 @@
+---
+description: "Invites to a Hooba server: registration by invite code only, personal member codes, staff codes and who invited whom."
+---
+
 # Invites
 
 You can register on a Hooba server **only with an invite code**. A random person who finds the server's address can't get in.

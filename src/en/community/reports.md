@@ -1,3 +1,7 @@
+---
+description: "Member reports on a Hooba server: where to see them, how to handle them and who can do it."
+---
+
 # Reports
 
 A member can report another member: right-click them → **«Пожаловаться»** (Report) → describe what happened. Anyone except the owner can be reported. Until a report is handled, a second one about the same person can't be sent — the menu shows «Жалоба на рассмотрении» (Report under review).

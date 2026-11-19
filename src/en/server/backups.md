@@ -1,3 +1,7 @@
+---
+description: "Hooba server backups: what is saved, nightly backups, manual backups, keeping copies off the server and restoring."
+---
+
 # Backups
 
 ## What is saved

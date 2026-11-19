@@ -1,3 +1,7 @@
+---
+description: "Who can do what on a Hooba server: the built-in owner, admin and member roles, staff permissions and channel permissions."
+---
+
 # Who can do what
 
 Hooba has three built-in roles and as many custom ones as you like.

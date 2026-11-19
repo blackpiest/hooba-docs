@@ -1,3 +1,7 @@
+---
+description: "The Hooba server control panel: where to open it, who can access it and what sections it has."
+---
+
 # Control panel
 
 The panel opens with the **shield** button in the header of the channel list, next to the server name. Only the owner and admins can see the button. The red counter on it is the number of new [reports](/en/community/reports).

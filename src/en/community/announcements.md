@@ -1,3 +1,7 @@
+---
+description: "Announcements in Hooba: a pop-up shown at a scheduled time to all members, to roles or to specific people."
+---
+
 # Announcements
 
 An announcement is a window that pops up over the app for members at a scheduled time. It's good for important things: rules, events, maintenance. Only the owner can create announcements.

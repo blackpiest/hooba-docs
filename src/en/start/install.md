@@ -1,4 +1,5 @@
 ---
+description: "How to install your own Hooba server on a VPS with one command: what the installer asks, how long it takes and what to do if it stops with an error."
 prev: false
 next:
   text: First login and owner

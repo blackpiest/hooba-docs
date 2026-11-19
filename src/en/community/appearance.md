@@ -1,3 +1,7 @@
+---
+description: "The Hooba server avatar and custom reaction images: how to upload, replace and delete them."
+---
+
 # Server avatar and reactions
 
 ## Server avatar

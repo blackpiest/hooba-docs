@@ -1,4 +1,5 @@
 ---
+description: "Как подключиться к VPS по SSH из Windows, macOS или Linux, чтобы вводить команды установки и обслуживания Hooba."
 next:
   text: Установка
   link: /start/install

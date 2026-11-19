@@ -1,3 +1,7 @@
+---
+description: "What a Hooba server needs: a VPS with Ubuntu or Debian, RAM, disk, a public IPv4 address, a domain or plain IP, and the ports to open."
+---
+
 # Requirements
 
 Hooba is a server for a single community: text channels, voice rooms for up to 8 people, screen sharing, roles, reactions and profile customization. You install it on a server you rent (a VPS), and everything — messages, images, passwords — is stored only on your side.

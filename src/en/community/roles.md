@@ -1,3 +1,7 @@
+---
+description: "Custom roles on a Hooba server: creating roles, role settings and permissions, assigning and removing them, built-in roles and deletion."
+---
+
 # Roles
 
 Custom roles help you split members into groups: "Game moderators", "Newcomers", "Streamers". Roles can restrict permissions, open private channels, and highlight a nickname with a color and badge. Only the **owner** can create and grant roles.
