@@ -34,6 +34,8 @@ Turn on **«Приватный канал»** (Private channel) in the channel s
 
 Other members don't see the channel at all. Staff see a private channel only if they're marked, like everyone else.
 
+While a private channel is open, the member list on the right shows only the people who can see that channel. In a public channel it shows all members of the server.
+
 ## Who can do what in a channel
 
 In the channel settings you can restrict who:
